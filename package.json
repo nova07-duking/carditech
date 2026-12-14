@@ -12,8 +12,8 @@
     "test": "pnpm check:links && pnpm check:security && pnpm build"
   },
   "dependencies": {
-    "@fontsource/barlow-condensed": "5.3.0",
-    "lucide": "1.48.0",
-    "vite": "8.3.1"
+    "@fontsource/barlow-condensed": "5.3.1",
+    "lucide": "1.90.0",
+    "vite": "8.4.2"
   }
 }
